@@ -2,6 +2,8 @@ syntax = "proto3";
 
 package retroterm.proto;
 
+option go_package = "retroterm/proto/retrotermproto";
+
 // Control channel messages exchanged for rendezvous, relays and file transfer negotiation.
 message ControlEnvelope {
   string kind = 1;        // e.g., REGISTER, RENDEZVOUS_HINT, FILE_OFFER

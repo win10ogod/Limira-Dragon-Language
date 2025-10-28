@@ -1,8 +1,13 @@
 package main
 
-import "fmt"
+import (
+	"os"
+
+	"retroterm/desktop/internal/commands"
+)
 
 func main() {
-    fmt.Println("RetroTerm desktop client placeholder")
+	if err := commands.NewRootCommand().Execute(); err != nil {
+		os.Exit(1)
+	}
 }
-

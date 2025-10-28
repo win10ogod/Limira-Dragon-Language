@@ -2,6 +2,8 @@ syntax = "proto3";
 
 package retroterm.proto;
 
+option go_package = "retroterm/proto/retrotermproto";
+
 // Envelope defines the encrypted payload exchanged between peers.
 message Envelope {
   bytes sender_pk   = 1;   // 32 bytes public key of the sender

@@ -3,13 +3,13 @@ version: "3"
 tasks:
   proto:
     cmds:
-      - echo "Proto generation placeholder"
-  server: 
+      - scripts/generate_proto.sh
+  server:
     cmds:
-      - echo "Server task placeholder"
+      - cd server && go build ./...
   desktop:
     cmds:
-      - echo "Desktop task placeholder"
+      - cd clients/desktop && go build ./...
   web:
     cmds:
-      - echo "Web task placeholder"
+      - cd clients/web && npm run build
