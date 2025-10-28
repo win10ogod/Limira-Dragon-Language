@@ -1,14 +1,14 @@
 .PHONY: proto server desktop web
 
 proto:
-@echo "Proto generation placeholder"
+@scripts/generate_proto.sh
 
 server:
-@echo "Server build placeholder"
+@cd server && go build ./...
 
 desktop:
-@echo "Desktop build placeholder"
+@cd clients/desktop && go build ./...
 
 web:
-@echo "Web build placeholder"
+@cd clients/web && npm run build
 
