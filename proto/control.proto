@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package retroterm.proto;
+
+// Control channel messages exchanged for rendezvous, relays and file transfer negotiation.
+message ControlEnvelope {
+  string kind = 1;        // e.g., REGISTER, RENDEZVOUS_HINT, FILE_OFFER
+  bytes payload = 2;      // Kind-specific payload; see docs/api for schemas
+  uint64 timestamp = 3;   // unix epoch millis for ordering
+  string version = 4;     // semantic version of the client emitting the message
+}
+

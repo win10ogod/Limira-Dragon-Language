@@ -1,0 +1,15 @@
+version: "3"
+
+tasks:
+  proto:
+    cmds:
+      - echo "Proto generation placeholder"
+  server: 
+    cmds:
+      - echo "Server task placeholder"
+  desktop:
+    cmds:
+      - echo "Desktop task placeholder"
+  web:
+    cmds:
+      - echo "Web task placeholder"
