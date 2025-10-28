@@ -1,0 +1,17 @@
+# Go
+bin/
+*.exe
+*.test
+cover.out
+
+# Node
+node_modules/
+dist/
+
+# Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Misc
+*.log

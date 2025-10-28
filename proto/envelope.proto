@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package retroterm.proto;
+
+// Envelope defines the encrypted payload exchanged between peers.
+message Envelope {
+  bytes sender_pk   = 1;   // 32 bytes public key of the sender
+  bytes receiver_id = 2;   // user_id or group_id encoded as bytes
+  uint64 counter    = 3;   // monotonic per-sender counter for replay protection
+  bytes nonce       = 4;   // 24-byte nonce for XChaCha20
+  bytes ciphertext  = 5;   // AEAD payload bytes
+  bytes mac         = 6;   // AEAD tag (16 bytes)
+  uint32 ver        = 7;   // protocol version indicator
+}
+
